@@ -1,0 +1,10 @@
+Copyright (c) 2026 Sridhatrikrishna Healthcare Private Limited.
+
+Sridhatrikrishna Staff Attendance Yantra – Lite is free software licensed under the GNU
+General Public License version 2 or, at the recipient's option, any later
+version. See LICENSE.txt for the complete licence.
+
+Sridhatrikrishna Healthcare Private Limited retains copyright in its original
+code. The GPL grants recipients permission to use, study, modify and
+redistribute the software under the licence terms. It does not transfer the
+company's names, logos or trademarks.
