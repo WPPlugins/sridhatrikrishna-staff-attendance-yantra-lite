@@ -4,7 +4,7 @@ Sridhatrikrishna Staff Attendance Yantra – Lite is free software distributed u
 
 ## Support channel
 
-For product support, contact `admin@sridhatrikrishna.com`. After the WordPress.org listing is live, its support forum can also be used for non-sensitive questions. WordPress.org support requests must not contain staff codes, passwords, personal data, database exports or private logs.
+For product support, contact `orthoyantra@gmail.com`. The WordPress.org support forum can also be used for non-sensitive questions. WordPress.org support requests must not contain staff codes, passwords, personal data, database exports or private logs.
 
 ## Updates
 
